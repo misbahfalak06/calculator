@@ -1,0 +1,8 @@
+a=float(input("enter the 1st number:"))
+b=float(input("enter the 2nd number:"))
+print("The sum is:",a+b)
+print("The difference is:",a-b)
+print("The product is:",a*b)
+print("The division is:",a/b)
+print("The modulus is:",a%b)
+print("The exponent is:",a**b)
